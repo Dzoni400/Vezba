@@ -39,7 +39,7 @@
       <div class="rezervacija-raspored">
 
       
-        <form class="forma" id="forma-rezervacija">
+        <form class="forma" id="forma-rezervacija" novalidate>
           <h2>Podaci za rezervaciju</h2>
 
           <div class="polja">
@@ -65,14 +65,7 @@
               <label for="trening">Trening</label>
               <select id="trening" name="trening">
                 <option value="">-- izaberite trening --</option>
-                <option value="1">Joga za početnike (Ponedeljak, 18:00)</option>
-                <option value="2">Kružni trening (Utorak, 19:00)</option>
-                <option value="3">Spinning (Sreda, 07:30)</option>
-                <option value="4">Kik-boks (Četvrtak, 20:00)</option>
-                <option value="5">HIIT (Petak, 18:30)</option>
-                <option value="6">Power joga (Subota, 10:00)</option>
-                <option value="7">Funkcionalni trening (Ponedeljak, 20:00)</option>
-                <option value="8">Boks za početnike (Subota, 12:00)</option>
+              
               </select>
               <span class="poruka"></span>
             </div>
@@ -131,6 +124,9 @@
       <p class="autorska">&copy; 2026 Teretana Puls. Primer sa vežbi iz predmeta UUIIS.</p>
     </div>
   </footer>
+
+  <script src ="podaci.js"></script>
+  <script src="rezervacija.js"></script>
 
 </body>
 </html>
